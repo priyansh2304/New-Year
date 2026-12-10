@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Happy New Year 2027</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="ending.css" />
+</head>
+<body>
+
+  <!-- Warm Rising Bokeh & Golden Embers Canvas -->
+  <canvas id="bg-bokeh"></canvas>
+
+  <!-- Subtle Radial Glow Behind Center Text -->
+  <div class="center-glow" aria-hidden="true"></div>
+
+  <!-- Main Finale Stage -->
+  <main id="ending-stage">
+    <div class="ending-content">
+      <span class="year-eyebrow reveal-item" style="--delay: 0.2s;">
+        Goodbye 2026 &bull; Hello 2027
+      </span>
+
+      <h1 class="ny-title reveal-item" style="--delay: 0.65s;">
+        Happy New Year
+      </h1>
+
+      <div class="divider-line reveal-item" style="--delay: 1.1s;"></div>
+
+      <!-- Edit this closing paragraph anytime to personalize -->
+      <p class="closing-message reveal-item" style="--delay: 1.45s;">
+        Thank you for being my favorite part of 2026. Whatever 2027 brings—new plans, random laughs, or quiet nights—I’m just glad I get to step into it with you.
+      </p>
+
+      <span class="signature reveal-item" style="--delay: 1.95s;">
+        Here’s to us, and everything ahead.
+      </span>
+    </div>
+
+    <!-- Subtle Replay Option -->
+    <button id="replay-btn" type="button" class="replay-btn reveal-item" style="--delay: 2.5s;">
+      &#8634; Watch again
+    </button>
+  </main>
+
+  <script src="ending.js"></script>
+</body>
+</html>

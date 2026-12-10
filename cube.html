@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>3D Memory Cube</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="cube.css" />
+</head>
+<body>
+
+  <!-- Ambient White & Bluish Sparkles -->
+  <canvas id="bg-sparkles"></canvas>
+
+  <!-- Main 3D Cube Stage -->
+  <main id="cube-stage">
+    <div id="scene-3d">
+      <div id="cube-pivot">
+        <!-- 6 Cube Faces injected via cube.js -->
+      </div>
+    </div>
+
+    <!-- Bottom Drag Hint, Progress Dots & Button Below Dots -->
+    <div id="cube-ui">
+      <p class="drag-hint">Drag anywhere to rotate &bull; Tap a side to open</p>
+      <div class="progress-dots" id="progress-dots"></div>
+      <button id="next-window-btn" type="button" class="next-window-btn hidden">
+        Continue to the end &rarr;
+      </button>
+    </div>
+  </main>
+
+  <!-- Expanded Card Overlay Modal -->
+  <div id="card-modal" class="modal-backdrop" aria-hidden="true">
+    <div class="modal-card" id="modal-card-box">
+      <span class="modal-tag" id="modal-emotion">Emotion</span>
+
+      <!-- Photo Placeholder (Swap with <img> later when adding photos) -->
+      <div class="photo-placeholder" id="modal-photo-box">
+        <span class="photo-label">[ Photo Placeholder ]</span>
+      </div>
+
+      <p class="modal-story" id="modal-story">
+        Memory text goes here.
+      </p>
+      <span class="modal-close-hint">Tap anywhere outside to return</span>
+    </div>
+  </div>
+
+  <script src="cube.js"></script>
+</body>
+</html>
